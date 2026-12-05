@@ -11,6 +11,7 @@ path = "src/main.rs"
 aoc-common = { path = "../aoc-common" }
 aoc-2024 = { path = "../aoc-2024" }
 aoc-2025 = { path = "../aoc-2025" }
+aoc-2026 = { path = "../aoc-2026" }
 
 clap.workspace = true
 anyhow.workspace = true

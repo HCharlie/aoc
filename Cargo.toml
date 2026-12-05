@@ -4,6 +4,7 @@ members = [
     "aoc",
     "aoc-2024", 
     "aoc-2025",
+    "aoc-2026",
 ]
 resolver = "2"
 

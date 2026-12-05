@@ -9,7 +9,7 @@ use std::time::Instant;
 #[command(about = "Advent of Code Solutions Runner", long_about = None)]
 #[command(version)]
 struct Args {
-    /// Year (2015-2025)
+    /// Year (2015-2026)
     year: u16,
 
     /// Day (1-25)
@@ -27,8 +27,8 @@ fn main() -> Result<()> {
     let args = Args::parse();
 
     // Validate year
-    if args.year < 2015 || args.year > 2025 {
-        anyhow::bail!("Year {} is out of range (2015-2025)", args.year);
+    if args.year < 2015 || args.year > 2026 {
+        anyhow::bail!("Year {} is out of range (2015-2026)", args.year);
     }
 
     // Validate day
@@ -46,6 +46,7 @@ fn main() -> Result<()> {
     let answer = match args.year {
         2024 => aoc2024::run_day_real(args.day, level)?,
         2025 => aoc2025::run_day_real(args.day, level)?,
+        2026 => aoc2026::run_day_real(args.day, level)?,
         _ => anyhow::bail!("Year {} is not implemented yet", args.year),
     };
 

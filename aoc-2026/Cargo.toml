@@ -1,0 +1,12 @@
+[package]
+name = "aoc-2026"
+edition.workspace = true
+version.workspace = true
+
+[lib]
+name = "aoc2026"
+path = "src/lib.rs"
+
+[dependencies]
+aoc-common = { path = "../aoc-common" }
+anyhow.workspace = true
