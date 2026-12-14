@@ -10,4 +10,4 @@ path = "src/lib.rs"
 [dependencies]
 aoc-core = { path = "../aoc-core" }
 anyhow.workspace = true
-z3 = "0.25.0"
+z3.workspace = true
