@@ -1,13 +1,5 @@
 #!/bin/bash
 
-for day in {1..25}; do
-    for level in 1 2; do
-        echo "########################################################"
-        echo "Checking day $day level $level"
-        echo "########################################################"
-        cargo run -- 2024 $day $level --submit
-        echo "########################################################"
-        echo "Done"
-        echo "########################################################"
-    done
-done
+set -e
+cd "$(dirname "$0")/.."
+exec cargo test --workspace --locked "$@"
