@@ -1,5 +1,5 @@
 [package]
-name = "aoc-common"
+name = "aoc-core"
 version.workspace = true
 edition.workspace = true
 

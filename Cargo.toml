@@ -1,6 +1,6 @@
 [workspace]
 members = [
-    "aoc-common",
+    "aoc-core",
     "aoc",
     "aoc-2024", 
     "aoc-2025",

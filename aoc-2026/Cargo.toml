@@ -8,6 +8,6 @@ name = "aoc2026"
 path = "src/lib.rs"
 
 [dependencies]
-aoc-common = { path = "../aoc-common" }
+aoc-core = { path = "../aoc-core" }
 anyhow.workspace = true
 z3 = "0.25.0"

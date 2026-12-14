@@ -96,7 +96,7 @@ dependencies = [
  "aoc-2024",
  "aoc-2025",
  "aoc-2026",
- "aoc-common",
+ "aoc-core",
  "clap",
 ]
 
@@ -105,7 +105,7 @@ name = "aoc-2024"
 version = "0.1.0"
 dependencies = [
  "anyhow",
- "aoc-common",
+ "aoc-core",
  "ordered-float",
  "regex",
  "rustworkx-core",
@@ -116,7 +116,7 @@ name = "aoc-2025"
 version = "0.1.0"
 dependencies = [
  "anyhow",
- "aoc-common",
+ "aoc-core",
  "z3",
 ]
 
@@ -125,12 +125,12 @@ name = "aoc-2026"
 version = "0.1.0"
 dependencies = [
  "anyhow",
- "aoc-common",
+ "aoc-core",
  "z3",
 ]
 
 [[package]]
-name = "aoc-common"
+name = "aoc-core"
 version = "0.1.0"
 dependencies = [
  "anyhow",

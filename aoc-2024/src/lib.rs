@@ -4,7 +4,7 @@
 #![deny(unused_must_use)]
 
 use anyhow::Result;
-use aoc_common::{run_real, Level};
+use aoc_core::{run_real, Level};
 
 mod day01;
 mod day02;

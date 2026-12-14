@@ -8,7 +8,7 @@ name = "aoc2024"
 path = "src/lib.rs"
 
 [dependencies]
-aoc-common = { path = "../aoc-common" }
+aoc-core = { path = "../aoc-core" }
 regex.workspace = true
 ordered-float.workspace = true
 rustworkx-core.workspace = true

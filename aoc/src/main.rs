@@ -1,5 +1,5 @@
 use anyhow::{Context, Result};
-use aoc_common::{submit_check_answer, Level};
+use aoc_core::{submit_check_answer, Level};
 use clap::Parser;
 use std::str::FromStr;
 use std::time::Instant;
