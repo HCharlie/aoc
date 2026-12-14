@@ -3,7 +3,9 @@ name = "aoc-core"
 version.workspace = true
 edition.workspace = true
 
-[dependencies]
-reqwest.workspace = true
-anyhow.workspace = true
+[features]
+client = ["dep:reqwest"]
 
+[dependencies]
+reqwest = { workspace = true, optional = true }
+anyhow.workspace = true

@@ -8,7 +8,7 @@ name = "aoc"
 path = "src/main.rs"
 
 [dependencies]
-aoc-core = { path = "../aoc-core" }
+aoc-core = { path = "../aoc-core", features = ["client"] }
 aoc-2024 = { path = "../aoc-2024" }
 aoc-2025 = { path = "../aoc-2025" }
 aoc-2026 = { path = "../aoc-2026" }

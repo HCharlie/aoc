@@ -1,5 +1,5 @@
 use anyhow::{Context, Result};
-use aoc_core::{submit_check_answer, Level};
+use aoc_core::{get_input_content, submit_check_answer, Level};
 use clap::Parser;
 use std::str::FromStr;
 use std::time::Instant;
@@ -39,16 +39,22 @@ fn main() -> Result<()> {
     // Parse level
     let level = Level::from_str(&args.level).context("Invalid level specified (use '1' or '2')")?;
 
-    // Benchmark the solution
-    let start = Instant::now();
-
-    // Run real input and optionally submit
-    let answer = match args.year {
-        2024 => aoc2024::run_day_real(args.day, level)?,
-        2025 => aoc2025::run_day_real(args.day, level)?,
-        2026 => aoc2026::run_day_real(args.day, level)?,
+    let solver = match args.year {
+        2024 => aoc2024::solver(args.day),
+        2025 => aoc2025::solver(args.day),
+        2026 => aoc2026::solver(args.day),
         _ => anyhow::bail!("Year {} is not implemented yet", args.year),
-    };
+    }
+    .with_context(|| format!("Invalid day specified: {}", args.day))?;
+
+    let start = Instant::now();
+    let input = get_input_content(args.year, args.day).with_context(|| {
+        format!(
+            "Failed to get input for year {} day {}",
+            args.year, args.day
+        )
+    })?;
+    let answer = solver(level, &input).context("Failed to solve puzzle")?;
 
     let duration = start.elapsed();
     println!("Total execution time: {:?}", duration);

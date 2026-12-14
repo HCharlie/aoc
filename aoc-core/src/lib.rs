@@ -1,8 +1,9 @@
+#[cfg(feature = "client")]
 mod aoc_client;
-mod runner;
+mod solver;
 mod types;
 
-// Explicitly re-export only the public items needed from each module
+#[cfg(feature = "client")]
 pub use aoc_client::{get_input_content, submit_check_answer};
-pub use runner::run_real;
+pub use solver::{solve, Solver};
 pub use types::Level;
